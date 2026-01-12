@@ -1,1 +1,0 @@
-Temat: [PORADNIK] Ollama 0.13.5 + ROCm 7.1 na AMD Radeon Instinct MI50 (32GB) – Działa! (Docker & Host)
