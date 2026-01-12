@@ -123,12 +123,13 @@ Model :qwen3-vl:8b
 ```bash 
 sudo rocm-smi --setpoweroverdrive 160
 ```
+```bash
 ========================= ROCm System Management Interface =========================
 ============================= Set GPU Power OverDrive ==============================
 GPU[0]          : Successfully set power to: 160W
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
-
+```
 
 ```bash
 for i in 1 2; do
@@ -184,12 +185,13 @@ przy ustawieniach domyślnych
 ```bash
  sudo rocm-smi --resetpoweroverdrive
 ```
-
+```bash
 ========================= ROCm System Management Interface =========================
 ============================ Reset GPU Power OverDrive =============================
 GPU[0]          : Successfully reset Power OverDrive to: 225W
 ====================================================================================
 =============================== End of ROCm SMI Log ================================
+```
 ```bash
 {
   "prompt_eval_count": 19,
