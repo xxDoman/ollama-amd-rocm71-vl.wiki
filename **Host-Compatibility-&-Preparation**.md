@@ -1,6 +1,6 @@
 
 
-### ## 0. Host Compatibility & Preparation
+### 0. Host Compatibility & Preparation
 
 Before running Docker, you must ensure that your host system correctly identifies the MI50 card and has the necessary drivers/modules loaded.
 
