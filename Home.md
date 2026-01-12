@@ -324,7 +324,7 @@ At 225W (default):
 ❄️ Cooling & Stability: MI50 is passive. I'm using an AliExpress fan shroud + turbo blower controlled via CoolerControl. Crucial: Set your fan curve based on GPU Temp Junction.
 
 Full Load (225W): Junction stays at ~86°C (safe). GPU in sys monitor at ~65°C (~70°C max)
-Mi50 fan controlled by curve in CoolerControl from Juncion GPU temperature, connected to a port on the motherboard
+ 
 ## Important notes
 
 - Passing through `/dev/kfd` and `/dev/dri` is required.
